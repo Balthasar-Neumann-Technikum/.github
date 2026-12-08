@@ -42,13 +42,14 @@ Each repository provides information about its scope, contributors, usage and ap
 
 ## Research and Open Science
 
-Members of our teaching staff contribute to the scientific community through scholarly publications, peer review and academic collaboration. Existing publications associated with BNT include research in vocational and engineering education, professional competence development and learning processes.
+Members of our teaching staff contribute to the scientific community through scholarly publications, peer review and academic collaboration.
 
-We aim to build on these contributions and support the sharing of further scientific publications, research datasets and software, including in the fields of computer science and artificial intelligence.
+Our institutional bibliography documents scientific publications associated with BNT, including complete bibliographic references, author information and DOI links.
 
-A dedicated research and publications repository is planned to provide a central overview of scientific contributions associated with BNT, including full bibliographic references and DOI links.
+We aim to support accessible and reproducible research, responsible data sharing and knowledge transfer across education, science and professional practice.
 
-<!-- Replace the preceding sentence with a link to the research-and-publications repository once it is available. -->
+**[Explore our Research and Publications](https://github.com/Balthasar-Neumann-Technikum/research-and-publications)**
+
 
 ## Contributing, Licensing and Reuse
 
